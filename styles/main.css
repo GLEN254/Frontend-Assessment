@@ -1,0 +1,226 @@
+body {
+    background-color: #f3f3f3;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.page-wrapper {
+    min-height: 100dvh;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    background-color: #f3f3f3;
+}
+
+.main-card {
+    background: #2c2c2c;
+    border-radius: 20px;
+    color: white;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+}
+
+.main-card > *:last-child {
+    margin-top: auto;
+}
+
+/* Base stat card styling */
+
+.stat-header {
+    min-width: 0; 
+}
+
+.stat-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.stat-text p {
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.stat-card {
+    border-radius: 16px;
+    padding: 15px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect for polish */
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Image inside card */
+.stat-img {
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+}
+
+/* Name styling */
+.stat-card p {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+/* Number styling */
+.stat-card h4 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+/* Top-left card */
+.stat-1 {
+    background-color: #d8a7b1;   
+    color: #000;
+}
+
+/* Top-right card */
+.stat-2 {
+    background-color: #cdeac0;  
+    color: #000;
+}
+
+/* Bottom-left card */
+.stat-3 {
+    background-color: #f6bd60;   
+    color: #000;
+}
+
+/* Bottom-right card */
+.stat-4 {
+    background-color: #f28482;   
+    color: #000;
+}
+
+/* INFO SECTION */
+.info-box {
+    background: linear-gradient(135deg, #f4a261, #e76f51);
+    border-radius: 14px;
+    padding: 18px;
+    color: #ffffff;
+}
+
+.info-box strong {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: black;
+}
+
+.info-box p1 {
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.4;
+    color: rgb(2, 41, 99);
+}
+
+.info-box p {
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.4;
+    color: black;
+}
+
+/* FOUNDATION CARD */
+.foundation {
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: #2f2f2f;
+}
+
+.foundation .membership-header {
+    background-color: #f4a261;
+    color: white;
+    padding: 14px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+}
+
+.foundation .membership-content {
+    display: none;
+    padding: 16px;
+    background-color: #3a3a3a;
+}
+
+.foundation .membership-content p {
+    color: #ffffff;
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* ECONOMY CARD */
+.economy {
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: #2f2f2f;
+}
+
+.economy .membership-header {
+    background-color: #457b9d;
+    color: #ffffff;
+    padding: 14px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+}
+
+.economy .membership-content {
+    display: none;
+    padding: 16px;
+    background-color: #3a3a3a;
+}
+
+.economy .membership-content p {
+    color: #ffffff;
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.profile-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.profile-section h5 {
+    font-weight: 600;
+}
+
+/* Responsive improvements */
+@media (max-width: 576px) {
+    .main-card {
+        padding: 20px;
+    }
+}
+
+/* CARD FOOTER */
+.card-footer-custom {
+    background-color: #f4a261;
+    padding: 10px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-top: 20px;
+}
+
+.card-footer-custom small {
+    font-size: 11px;
+    font-weight: 500;
+    color: #000;
+}
